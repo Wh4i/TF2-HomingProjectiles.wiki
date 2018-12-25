@@ -5,10 +5,16 @@
   * [**v1.0.0 (14/11/2018)**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Changelog/#v100-14112018)
 
 # v1.0
+* # v1.4.0 (12/12/2018)
+  * Added a command : "sm_homingremoveall"
+  * Added some ConVars : 
+    * sm_homingprojectiles_speed
+    * sm_homingprojectiles_reflectspeed
+  * "Improved" Homing Head code. (I just took a part of [**Pelipoika**](https://forums.alliedmods.net/member.php?u=181730)'s plugin code)
 * # v1.2.0 (08/12/2018)
   * Fixed some dumb errors
   * Added some commands : 
-    * sm_homing
+    * sm_homing 
     * sm_homingarrowhead
     * sm_hominghead
     * sm_homingrocketfeet
