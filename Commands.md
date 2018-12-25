@@ -11,6 +11,7 @@ Name | Usage | Usage2 | Usage3 | Flag
 [**sm_hominghead**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Commands/#commands-description) | **\<target\>** **\<on/off/1/0\>** | **\<target\>** | **\<nothing\>** | **Slay** (f)
 [**sm_homingrocketfeet**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Commands/#commands-description) | **\<target\>** **\<on/off/1/0\>** | **\<target\>** | **\<nothing\>** | **Slay** (f)
 [**sm_homingfeet**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Commands/#commands-description) | **\<target\>** **\<on/off/1/0\>** | **\<target\>** | **\<nothing\>** | **Slay** (f)
+[**sm_homingremoveall**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Commands/#commands-description) | **\<target\>** | **\<nothing\>** | - | **Slay** (f)
 # [``Commands Description``](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Commands/#commands-list)
 Name | Descriptions
 ---- | ---- 
@@ -20,3 +21,4 @@ Name | Descriptions
 [**sm_hominghead**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Commands/#commands-list) | Same as above
 [**sm_homingrocketfeet**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Commands/#commands-list) | Toggle or Enable/Disable Homing Rocket to Feet
 [**sm_homingfeet**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Commands/#commands-list) | Same as above
+[**sm_homingremoveall**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Commands/#commands-list) | Remove All Homing Projectiles
