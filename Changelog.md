@@ -1,7 +1,7 @@
 # Release Version (DD/MM/YYYY)
 # Contents
 * [**v1.0**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Changelog#v10)
-  * [**v1.4.0 (12/12/2018)**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Changelog/#v140-12122018)
+  * [**v1.5.0 (12/12/2018)**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Changelog/#v150-12122018)
   * [**v1.2.0 (08/12/2018)**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Changelog/#v120-08122018)
   * [**v1.0.0 (14/11/2018)**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Changelog/#v100-14112018)
 
