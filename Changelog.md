@@ -2,6 +2,7 @@
 # Contents
 * [**v1**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Changelog#v1)
   * [**v1.6**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Changelog/#v16)
+    * [**v1.6.5 (25/12/2018)**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Changelog/#v165-25122018)
     * [**v1.6.0 (25/12/2018)**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Changelog/#v160-25122018)
   * [**v1.5**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Changelog/#v15)
     * [**v1.5.0 (12/12/2018)**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Changelog/#v150-12122018)
@@ -12,6 +13,8 @@
 
 # v1
 * # v1.6
+  * ## v1.6.5 (25/12/2018)
+    * Now, when you have hominghead enabled but have a rocket launcher, you will not have homingprojectiles (bug fixed)
   * ## v1.6.0 (25/12/2018)
     * Removed 2 ConVars : 
       * sm_homingprojectiles_head
