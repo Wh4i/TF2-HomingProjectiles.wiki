@@ -19,7 +19,7 @@ Index :
 >  * 2 = The Real Owner (that means not the airblaster)
 >  * 4 = Enemies
 >  * 8 = Allies
->  * 16 = Smooth projectiles turn (Useless alone)
+>  * 16 = Smooth projectiles turn (Useless alone, and you lose a little the precision)
 
 If you want your projectiles target : 
 * enemies and have smooth turn = 20 because 20 = 4 + 16
