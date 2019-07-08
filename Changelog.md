@@ -14,7 +14,7 @@
 * # v1.6
   * ## v1.6.5 (25 Dec 2018)
     * Now, when you have hominghead enabled but have a rocket launcher, you will not have homingprojectiles (bug fixed)
-  * ## v1.6.0 (25/12/2018)
+  * ## v1.6.0 (25 Dec 2018)
     * Removed 2 ConVars : 
       * sm_homingprojectiles_head
       * sm_homingprojectiles_feet
