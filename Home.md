@@ -1,6 +1,6 @@
 # **Download**
 > * [**Stable Version**](https://github.com/Wh4i/TF2-HomingProjectiles/releases)
-> * [**Developpement Version (only latest)**](https://github.com/Wh4i/TF2-HomingProjectiles/archive/master.zip)
+> * [**Development Version (only latest)**](https://github.com/Wh4i/TF2-HomingProjectiles/archive/master.zip)
 # **Informations**
 >   * [**Commands**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Commands)
 >   * [**ConVars**](https://github.com/Wh4i/TF2-HomingProjectiles/wiki/Console-Variables)
