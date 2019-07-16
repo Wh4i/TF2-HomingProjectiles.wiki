@@ -18,8 +18,9 @@
     * Removed 2 ConVars : 
       * sm_homingprojectiles_head
       * sm_homingprojectiles_feet
-    * Code better
 Because useless
+    * Code better
+
 * ## v1.5
   * ## v1.5.0 (12 Dec 2018)
     * Added a command : "sm_homingremoveall"
