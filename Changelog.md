@@ -18,7 +18,7 @@
     * Removed 2 ConVars : 
       * sm_homingprojectiles_head
       * sm_homingprojectiles_feet
-Because useless
+      * Because useless
     * Code better
 
 * ## v1.5
